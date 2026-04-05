@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kulas Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Kulas Store</h1>
+  </header>
+
+  <main class="product-container">
+    <div class="product-images">
+      <div class="thumbnails">
+        <img src="gehh" alt="gehh">
+      </div>
+    </div>
+
+    <div class="product-details">
+      <h2>Cool Pants</h2>
+      <p class="price">P366</p>
+      <p class="description">These high rise trousers are tailored from a lightweight merino wool blend, offering a polished look for boardroom meetings. .</p>
+
+      <label for="size">Size:</label>
+      <select id="size">
+        <option>6</option>
+        <option>7</option>
+        <option>8</option>
+        <option>9</option>
+      </select>
+
+      <label for="quantity">Quantity:</label>
+      <input type="number" id="quantity" min="1" value="1">
+
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+  </main>
+
+  <section class="tabs">
+    <button onclick="showTab('desc')">Description</button>
+    <button onclick="showTab('reviews')">Reviews</button>
+
+
+    <div id="desc" class="tab-content active">
+      <p>These sneakers are made with breathable fabric and durable soles, designed for comfort and style.</p>
+    </div>
+    <div id="reviews" class="tab-content">
+      <p>⭐️⭐️⭐️⭐️⭐️ "Super comfy and stylish!"</p>
+      <p>⭐️⭐️⭐️⭐️ "Great value for the price."</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 My Online Store</p>
+  </footer>
+</body>
+</html>
